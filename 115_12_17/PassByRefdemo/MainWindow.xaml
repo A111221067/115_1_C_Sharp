@@ -1,0 +1,169 @@
+<Window x:Class="YourApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="值修改器"
+        Width="500"
+        Height="350"
+        WindowStartupLocation="CenterScreen">
+    <Grid Margin="30">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="150" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+
+        <Label Grid.Row="0"
+               Grid.Column="0"
+               Margin="0,0,10,10"
+               VerticalAlignment="Center"
+               Content="原本的值：" />
+
+        <TextBox x:Name="OriginalValueTextBox"
+                 Grid.Row="0"
+                 Grid.Column="1"
+                 Margin="0,0,0,10"
+                 Height="30"
+                 VerticalContentAlignment="Center" />
+
+        <Label Grid.Row="1"
+               Grid.Column="0"
+               Margin="0,0,10,10"
+               VerticalAlignment="Center"
+               Content="修改中的值：" />
+
+        <Label x:Name="EditingValueLabel"
+               Grid.Row="1"
+               Grid.Column="1"
+               Margin="0,0,0,10"
+               Height="30"
+               VerticalContentAlignment="Center"
+               Content="" />
+
+        <Label Grid.Row="2"
+               Grid.Column="0"
+               Margin="0,0,10,10"
+               VerticalAlignment="Center"
+               Content="修改過後的值：" />
+
+        <Label x:Name="ModifiedValueLabel"
+               Grid.Row="2"
+               Grid.Column="1"
+               Margin="0,0,0,10"
+               Height="30"
+               VerticalContentAlignment="Center"
+               Content="" />
+
+        <Label Grid.Row="3"
+               Grid.Column="0"
+               Margin="0,0,10,10"
+               VerticalAlignment="Center"
+               Content="值的內容：" />
+
+        <Label x:Name="ValueContentLabel"
+               Grid.Row="3"
+               Grid.Column="1"
+               Margin="0,0,0,10"
+               Height="30"
+               VerticalContentAlignment="Center"
+               Content="" />
+
+        <Button Grid.Row="4"
+                Grid.Column="1"
+                Width="100"
+                Height="35"
+                HorizontalAlignment="Left"
+                Content="開始" />
+    </Grid>
+</Window><Window x:Class="YourApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="值修改器"
+        Width="500"
+        Height="350"
+        WindowStartupLocation="CenterScreen">
+    <Grid Margin="30">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="150" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+
+        <Label Grid.Row="0"
+               Grid.Column="0"
+               Margin="0,0,10,10"
+               VerticalAlignment="Center"
+               Content="原本的值：" />
+
+        <TextBox x:Name="OriginalValueTextBox"
+                 Grid.Row="0"
+                 Grid.Column="1"
+                 Margin="0,0,0,10"
+                 Height="30"
+                 VerticalContentAlignment="Center" />
+
+        <Label Grid.Row="1"
+               Grid.Column="0"
+               Margin="0,0,10,10"
+               VerticalAlignment="Center"
+               Content="修改中的值：" />
+
+        <Label x:Name="EditingValueLabel"
+               Grid.Row="1"
+               Grid.Column="1"
+               Margin="0,0,0,10"
+               Height="30"
+               VerticalContentAlignment="Center"
+               Content="" />
+
+        <Label Grid.Row="2"
+               Grid.Column="0"
+               Margin="0,0,10,10"
+               VerticalAlignment="Center"
+               Content="修改過後的值：" />
+
+        <Label x:Name="ModifiedValueLabel"
+               Grid.Row="2"
+               Grid.Column="1"
+               Margin="0,0,0,10"
+               Height="30"
+               VerticalContentAlignment="Center"
+               Content="" />
+
+        <Label Grid.Row="3"
+               Grid.Column="0"
+               Margin="0,0,10,10"
+               VerticalAlignment="Center"
+               Content="值的內容：" />
+
+        <Label x:Name="ValueContentLabel"
+               Grid.Row="3"
+               Grid.Column="1"
+               Margin="0,0,0,10"
+               Height="30"
+               VerticalContentAlignment="Center"
+               Content="" />
+
+        <Button Grid.Row="4"
+                Grid.Column="1"
+                Width="100"
+                Height="35"
+                HorizontalAlignment="Left"
+                Content="開始" />
+    </Grid>
+</Window>
