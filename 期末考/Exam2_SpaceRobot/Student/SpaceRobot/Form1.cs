@@ -22,6 +22,7 @@ namespace SpaceRobot
         {
             // 建立設計工具中的所有控制項。
             InitializeComponent();
+            restartButton.Click += restartButton_Click;
 
             // 將目前的遊戲資料顯示在畫面上。
             UpdateStatus();
@@ -196,9 +197,19 @@ namespace SpaceRobot
         // 目前保留原本內容，不改動程式邏輯。
         private void restartButton_Click(object sender, EventArgs e)
         {
+            energy = 12;
+            crystals = 0;
+            scannerCharged = false;
 
+            readyPictureBox.Visible = true;
+            safePictureBox.Visible = false;
+            challengePictureBox.Visible = false;
+
+            messageLabel.Text = "請選擇一條路線。";
+
+            SetRouteButtonsEnabled(true);
+            UpdateStatus();
         }
 
-        // TODO 在設計工具加入 restartButton 和 messageLabel，並建立重新開始的 Click 事件。
     }
 }

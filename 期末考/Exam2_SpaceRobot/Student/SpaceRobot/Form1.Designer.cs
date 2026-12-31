@@ -194,7 +194,7 @@ namespace SpaceRobot
             // messageLabel
             // 
             messageLabel.AutoSize = true;
-            messageLabel.Location = new Point(64, 483);
+            messageLabel.Location = new Point(24, 484);
             messageLabel.Name = "messageLabel";
             messageLabel.Size = new Size(188, 28);
             messageLabel.TabIndex = 11;
